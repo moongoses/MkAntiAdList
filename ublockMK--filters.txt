@@ -20,6 +20,9 @@ maktel.mk##.sidebar-main
 ||ads.tv21.tv/www/images/*g
 
 !it.forum proizvodi, goren baner forum i sajt, futeri so statistika i meni
+##.itfc-proBanner-fallback
+##.itfc-proBanner-viewport
+##.js-itfcProBanner.itfc-proBanner
 ##.itf-market-widget
 ##.itf-header-ad
 ###itmk-market-header-ad
